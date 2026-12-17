@@ -236889,5 +236889,33 @@
     "hrMin": "42",
     "horaHrMin": "14:00",
     "pintMax": "0,0"
+  },
+  {
+    "fecha": "2026-12-12",
+    "indicativo": "3196",
+    "nombre": "MADRID, CUATRO VIENTOS",
+    "provincia": "MADRID",
+    "altitud": "690",
+    "tmed": 8.1,
+    "prec": 0.0,
+    "tmin": 1.9,
+    "horatmin": "06:45",
+    "tmax": 14.3,
+    "horatmax": "15:15",
+    "dir": 22.0,
+    "velmedia": 1.7,
+    "racha": 5.6,
+    "horaracha": "14:40",
+    "sol": 8.9,
+    "presMax": 945.7,
+    "horaPresMax": "23",
+    "presMin": 943.0,
+    "horaPresMin": "04",
+    "hrMedia": "69",
+    "hrMax": "100",
+    "horaHrMax": "Varias",
+    "hrMin": "49",
+    "horaHrMin": "14:00",
+    "pintMax": "0,0"
   }
 ]
